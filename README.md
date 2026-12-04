@@ -22,9 +22,20 @@ Upload Project Code. | November 13th, 2026
 
 The complete code has been uploaded successfully.
 
-The paper needs to be revised in accordance with the comments from the INNOVIAIR reviewers. | November 19th, 2026
+The paper needs to be revised in accordance with the comments from the INNOVIAIR reviewers. (Review Round 1) | November 19th, 2026
 
-Submit the revised version of the paper. | November 29th, 2026
+Submit the revised version of the paper. (Revisions Uploaded). | November 29th, 2026
+
+Our submission has been reviewed and we are encouraged to submit revisions. (Review Round 2). | December 1st, 2026
+
+Submit the revised version of the paper. (Revisions Uploaded). |  December 2nd, 2026
+
+INNOVIAIR, Applied Artificial Intelligence Research (AAIR) Academic Committee have decided to accept your submission without further revision. | December 4th, 2026
+
+##Certificate of Acceptance##
+通过网盘分享的文件：Certificate of Acceptance-AAIR-251172.pdf
+链接: https://pan.baidu.com/s/1vP2BhrfoloaTrJ7g0NdyFg?pwd=tnhk 提取码: tnhk
+
 
 
 
