@@ -30,7 +30,7 @@ Our submission has been reviewed and we are encouraged to submit revisions. (Rev
 
 Submit the revised version of the paper. (Revisions Uploaded). |  December 2nd, 2026
 
-INNOVIAIR, Applied Artificial Intelligence Research (AAIR) Academic Committee have decided to accept your submission without further revision. | December 4th, 2026
+INNOVIAIR, Applied Artificial Intelligence Research (AAIR) Academic Committee have decided to accept our submission without further revision. | December 4th, 2026
 
 ##Certificate of Acceptance##
 通过网盘分享的文件：Certificate of Acceptance-AAIR-251172.pdf
