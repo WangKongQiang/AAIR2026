@@ -32,6 +32,14 @@ Submit the revised version of the paper. (Revisions Uploaded). |  December 2nd, 
 
 INNOVIAIR, Applied Artificial Intelligence Research (AAIR) Academic Committee have decided to accept our submission without further revision. | December 4th, 2026
 
+Start plagiarism check for manuscript to meet post-acceptance review requirements. | December 7th, 2026
+
+Passed the Plagiarism Check for Manuscript, meeting the post-acceptance review requirements. | December 14th, 2026
+
+Start confirmation of paper formatting and publication matters. | December 14th, 2026
+
+Complete confirmation of paper formatting and publication matters. | December 15th, 2026
+
 ##Certificate of Acceptance##
 通过网盘分享的文件：Certificate of Acceptance-AAIR-251172.pdf
 链接: https://pan.baidu.com/s/1vP2BhrfoloaTrJ7g0NdyFg?pwd=tnhk 提取码: tnhk
