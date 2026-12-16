@@ -40,6 +40,8 @@ Start confirmation of paper formatting and publication matters. | December 14th,
 
 Complete confirmation of paper formatting and publication matters. | December 15th, 2026
 
+Paper Accepted and Published. |  December 15th, 2026
+
 ##Certificate of Acceptance##
 通过网盘分享的文件：Certificate of Acceptance-AAIR-251172.pdf
 链接: https://pan.baidu.com/s/1vP2BhrfoloaTrJ7g0NdyFg?pwd=tnhk 提取码: tnhk
